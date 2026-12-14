@@ -20,9 +20,7 @@ Scripts/
 | [bash/](bash/README.md) | Scripts bash + exemples (`disk-usage.sh`, `cleanup-temp.sh`) |
 | [powershell/](powershell/README.md) | Scripts PowerShell + exemples (`disk-usage.ps1`, `cleanup-temp.ps1`) |
 | [python/](python/README.md) | Scripts Python (vide pour l'instant) |
-| [memos/bash.md](memos/bash.md) | Mémo bash |
-| [memos/powershell.md](memos/powershell.md) | Mémo PowerShell |
-| [memos/git.md](memos/git.md) | Mémo git |
+| [memos/](memos/README.md) | Mémos découpés par thème : [bash/](memos/bash/README.md) (9 fiches), [powershell/](memos/powershell/README.md) (9 fiches), [git/](memos/git/README.md) (6 fiches) |
 
 ## Conventions
 
